@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situs Web Komprehensif Saya</title>
+    <meta name="description" content="Ini adalah contoh halaman HTML yang komprehensif.">
+    
+    </head>
+<body>
+
+    <header>
+        <h1>Selamat Datang di Situs Saya!</h1>
+        <p>Belajar HTML dari dasar hingga mahir.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#fitur">Fitur Utama</a></li>
+            <li><a href="#kontak">Hubungi Kami</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <article>
+            <h2 id="tentang">Tentang HTML</h2>
+            <p><strong>HTML (HyperText Markup Language)</strong> adalah bahasa standar untuk membuat dan menyusun halaman web di World Wide Web. Ini memberikan <em>struktur</em> pada halaman web, termasuk judul, paragraf, daftar, dan gambar.</p>
+            <hr>
+            <p>Contoh lain dari penggunaan teks: <br>Ini adalah baris baru.</p>
+        </article>
+
+        <section id="fitur">
+            <h2>Fitur Utama</h2>
+            <h3>Daftar Tak Berurutan (<ul>)</h3>
+            <ul>
+                <li>Tag Semantik Modern</li>
+                <li>Elemen Multimedia</li>
+                <li>Formulir Interaktif</li>
+            </ul>
+
+            <h3>Daftar Berurutan (<ol>)</h3>
+            <ol>
+                <li>Buat file HTML.</li>
+                <li>Tulis kode di dalamnya.</li>
+                <li>Buka di browser.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Galeri Multimedia</h2>
+            <h3>Contoh Gambar (<img>)</h3>
+            <img src="https://via.placeholder.com/300" alt="Placeholder gambar">
+            <br>
+            <small>Gambar placeholder dari <a href="https://via.placeholder.com/">placeholder.com</a></small>
+
+            <h3>Contoh Video (<video>)</h3>
+            <video width="320" height="240" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Browser Anda tidak mendukung tag video.
+            </video>
+        </section>
+
+        <section id="kontak">
+            <h2>Hubungi Kami</h2>
+            <form action="/submit-form" method="post">
+                <label for="nama">Nama:</label><br>
+                <input type="text" id="nama" name="nama" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="pesan">Pesan:</label><br>
+                <textarea id="pesan" name="pesan" rows="4" cols="50"></textarea><br><br>
+
+                <input type="checkbox" id="setuju" name="setuju">
+                <label for="setuju">Saya setuju dengan syarat dan ketentuan.</label><br><br>
+
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Data Pengunjung</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Usia</th>
+                        <th>Kota</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Budi</td>
+                        <td>25</td>
+                        <td>Jakarta</td>
+                    </tr>
+                    <tr>
+                        <td>Siti</td>
+                        <td>30</td>
+                        <td>Bandung</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Situs Web Saya. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
